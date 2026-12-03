@@ -1,0 +1,12 @@
+# macOS 与编辑器产生的临时文件
+.DS_Store
+.vscode/
+.idea/
+
+# 本地导出的备份与日志
+*.log
+*.tgz
+*.dump
+
+# 各人自己的作答文件，避免覆盖他人
+my-answers*.sql
